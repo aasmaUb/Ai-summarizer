@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Test Extension",
+  "version": "1.0",
+  "description": "A simple Chrome extension for testing popup UI.",
+  "icons": {
+    "48": "images/icon48.png",
+    "128": "images/icon128.png"
+  },
+  "action": {
+    "default_icon": {
+      "48": "images/icon48.png"
+    },
+    "default_popup": "popup.html",
+    "default_title": "My Extension"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": []
+}
